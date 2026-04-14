@@ -1,0 +1,12 @@
+---
+- name: Configure pay-api web nodes
+  hosts: webservers
+  become: yes
+  roles:
+    - pay-api
+
+- name: Configure pay-api database node
+  hosts: dbservers
+  become: yes
+  roles:
+    - pay-api

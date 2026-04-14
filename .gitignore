@@ -1,0 +1,17 @@
+# Keys & secrets
+*.pem
+*.key
+
+# Logs
+*.log
+*.retry
+
+# Ansible
+*.retry
+
+# Python (just in case)
+__pycache__/
+*.pyc
+
+# Env files
+.env
